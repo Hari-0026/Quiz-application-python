@@ -1,0 +1,3 @@
+[submodule "streamlit-demo"]
+	path = streamlit-demo
+	url = https://github.com/Hari-0026/python-quiz-streamlit.git
