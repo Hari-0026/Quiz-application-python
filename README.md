@@ -1,26 +1,27 @@
-🧠 Python Quiz Application
 
-«A beginner-friendly command-line quiz application built using Python.»
+# 🧠 Python Quiz Application
+
+> A beginner-friendly command-line quiz application built using Python.
 
 ---
 
-📌 About
+# 📌 About
 
 This is a simple command-line Quiz Application developed using Python. The project was created to strengthen my understanding of Python fundamentals such as functions, loops, lists, dictionaries, and conditional statements by building a real-world project without copying code.
 
 ---
 
-🌐 Web Demo
+# 🌐 Web Demo
 
 I also created a web version of this project using Streamlit to learn how to build Python applications for the browser.
 
-""Live Demo" (https://img.shields.io/badge/🚀_LIVE_DEMO-Try_Now-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)" (https://python-quiz-app-wbzcuzgq2ceyz6zn6dxqqg.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Try_Now-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://python-quiz-app-wbzcuzgq2ceyz6zn6dxqqg.streamlit.app/)
 
-""Source Code" (https://img.shields.io/badge/💻_SOURCE_CODE-View_Repository-blue?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Hari-0026/python-quiz-streamlit)
+[![Source Code](https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hari-0026/python-quiz-streamlit)
 
 ---
 
-✨ Features
+# ✨ Features
 
 - 📋 Menu-driven interface
 - ❓ 10 Multiple Choice Questions
@@ -33,25 +34,25 @@ I also created a web version of this project using Streamlit to learn how to bui
 
 ---
 
-🛠️ Built With
+# 🛠️ Built With
 
 - Python 3
 
 ---
 
-📚 Concepts Used
+# 📚 Concepts Used
 
 - Functions
 - Lists
 - Dictionaries
 - For Loop
 - While Loop
-- Conditional Statements ("if", "elif", "else")
+- Conditional Statements (`if`, `elif`, `else`)
 - User Input Handling
 - Score Tracking
 - Program Design
 
-🚀 Future Improvements
+# 🚀 Future Improvements
 
 - [ ] Randomize question order
 - [ ] Add multiple difficulty levels
@@ -60,7 +61,7 @@ I also created a web version of this project using Streamlit to learn how to bui
 - [ ] Add more quiz categories
 - [ ] Improve input validation
 
-🎯 Learning Outcomes
+# 🎯 Learning Outcomes
 
 Through this project, I learned:
 
@@ -73,6 +74,6 @@ Through this project, I learned:
 
 ---
 
-👨‍💻 Author
+# 👨‍💻 Author
 
 - Developed by Hari as a python learning journey
